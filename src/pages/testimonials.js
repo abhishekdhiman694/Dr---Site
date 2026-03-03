@@ -85,7 +85,7 @@ export default function TestimonialsPage() {
                                 </div>
                                 <div class="emergency-text">
                                     <span>Emergency Contact</span>
-                                    <strong>+91-8891687297</strong>
+                                    <strong>7494914293, 0171-2987297</strong>
                                 </div>
                             </div>
                         </div>

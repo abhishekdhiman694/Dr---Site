@@ -1,14 +1,12 @@
 export default function GalleryPage() {
-    // Gallery Data with Categories
-    const galleryItems = [
-        { id: 1, category: 'facility', title: 'Hospital Building', desc: 'Main medical block in Ambala City', img: '/assets/HOSPITAL BUILDING.jpg', class: 'gallery-item-large' },
-        { id: 2, category: 'facility', title: 'Reception Area', desc: 'Welcoming patient helpdesk', img: '/assets/IMG20231206183347.jpg' },
-        { id: 3, category: 'facility', title: 'Patient Care Area', desc: 'Modern ward infrastructure', img: '/assets/IMG20231206183358.jpg' },
-        { id: 4, category: 'tech', title: 'Advanced Imaging', desc: 'Digital diagnostic systems', img: '/assets/IMG20231224162005.jpg' },
-        { id: 5, category: 'surgery', title: 'Operation Theatre', desc: 'Sterile surgical suite', img: '/assets/IMG20231224162033.jpg' },
-        { id: 6, category: 'surgery', title: 'Modern OT Suite', desc: 'Equipped for complex procedures', img: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800' },
-        { id: 7, category: 'facility', title: 'Consultation Room', desc: 'Private doctor desks', img: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800' },
-        { id: 8, category: 'tech', title: 'Critical Care Monitoring', desc: 'Real-time patient tracking', img: 'https://images.unsplash.com/photo-1516549141258-37ed551068ba?auto=format&fit=crop&q=80&w=800' },
+    // Operation Theatre Images (Latest)
+    const otImages = [
+        { id: 'ot1', title: 'Advanced Surgical Suite', desc: 'Modern orthopaedic OT with laminar airflow', img: '/assets/fwdoperationtheatre/image.png' },
+        { id: 'ot2', title: 'Sterile Environment', desc: 'Strict infection control and shadowless lighting', img: '/assets/fwdoperationtheatre/WhatsApp Image 2026-02-24 at 1.57.02 PM.jpeg' },
+        { id: 'ot3', title: 'OT Infrastructure', desc: 'State-of-the-art surgical facility setup', img: '/assets/fwdoperationtheatre/WhatsApp Image 2026-02-24 at 1.57.03 PM.jpeg' },
+        { id: 'ot4', title: 'Surgical Monitoring', desc: 'Real-time patient vital tracking during procedures', img: '/assets/fwdoperationtheatre/WhatsApp Image 2026-02-24 at 1.57.04 PM.jpeg' },
+        { id: 'ot5', title: 'Precision Equipment', desc: 'Precision-led orthopaedic tools and systems', img: '/assets/fwdoperationtheatre/WhatsApp Image 2026-02-24 at 1.57.05 PM.jpeg' },
+        { id: 'ot6', title: 'Modern OT View', desc: 'Comprehensive view of our sterile surgical zone', img: '/assets/fwdoperationtheatre/image copy.png' },
     ];
 
     // X-Ray & Surgery Results
@@ -23,20 +21,6 @@ export default function GalleryPage() {
         { id: 'x8', title: 'Knee Replacement Result', desc: 'Successful total knee arthroplasty outcome', img: '/assets/xray/IMG_20231222_183413.jpg' },
     ];
 
-    // Operation Theatre Images
-    const otImages = [
-        { id: 'ot1', title: 'Sterile OT Setup', desc: 'Fully prepared surgical suite for orthopaedic procedures', img: '/assets/fwdoperationtheatre/IMG-20220808-WA0057.jpg' },
-        { id: 'ot2', title: 'OT Equipment Overview', desc: 'State-of-the-art surgical equipment arrangement', img: '/assets/fwdoperationtheatre/IMG-20220808-WA0060.jpg' },
-        { id: 'ot3', title: 'Anaesthesia Station', desc: 'Modern anaesthesia monitoring setup', img: '/assets/fwdoperationtheatre/IMG-20220808-WA0062.jpg' },
-        { id: 'ot4', title: 'OT Suite Interior', desc: 'Laminar airflow operation theatre interior', img: '/assets/fwdoperationtheatre/IMG20231022105400.jpg' },
-        { id: 'ot5', title: 'Surgical Table Setup', desc: 'Precision-positioned orthopaedic surgical table', img: '/assets/fwdoperationtheatre/IMG20231022105409.jpg' },
-        { id: 'ot6', title: 'Instrument Tray', desc: 'Sterilised surgical instruments laid out for procedure', img: '/assets/fwdoperationtheatre/IMG20231022105431.jpg' },
-        { id: 'ot7', title: 'OT Lighting System', desc: 'High-intensity shadowless OT lights', img: '/assets/fwdoperationtheatre/IMG20231022105505.jpg' },
-        { id: 'ot8', title: 'Monitoring Systems', desc: 'Real-time vital signs monitoring during surgery', img: '/assets/fwdoperationtheatre/IMG20231022142108.jpg' },
-        { id: 'ot9', title: 'Post-Op Prep Area', desc: 'Clean post-operative recovery preparation area', img: '/assets/fwdoperationtheatre/IMG20231022142111.jpg' },
-        { id: 'ot10', title: 'Surgical Team Zone', desc: 'Dedicated scrub and sterile gowning area', img: '/assets/fwdoperationtheatre/IMG20231022142120.jpg' },
-        { id: 'ot11', title: 'OT Corridor', desc: 'Clean-zone entry corridor to operation theatre', img: '/assets/fwdoperationtheatre/IMG20231022142122.jpg' },
-    ];
 
     // Awards & Achievements
     const achievementImages = [
@@ -58,6 +42,29 @@ export default function GalleryPage() {
         { id: 'v6', title: 'Team in Action', desc: 'Our dedicated medical team performing critical care.', src: '/assets/videos/WhatsApp Video 2026-02-19 at 10.18.21 AM.mp4' },
         { id: 'v7', title: 'Sterilization Protocols', desc: 'Ensuring highest safety standards in our OT.', src: '/assets/videos/WhatsApp Video 2026-02-19 at 10.18.21 AM (1).mp4' },
         { id: 'v8', title: 'Joint Replacement Reel', desc: 'Specialized focus on joint replacement outcomes.', src: '/assets/videos/WhatsApp Video 2026-02-19 at 10.18.21 AM (2).mp4' },
+        { id: 'v9', title: 'Clinical Precision', desc: 'Showcasing our advanced orthopaedic surgical techniques.', src: '/assets/videos/WhatsApp Video 2026-02-23 at 5.20.47 PM.mp4' },
+        { id: 'v10', title: 'Facility Overview', desc: 'A detailed look at our modern medical infrastructure.', src: '/assets/videos/WhatsApp Video 2026-02-23 at 5.20.47 PM (1).mp4' },
+        { id: 'v11', title: 'Recovery Journey', desc: 'Observing the progress and rehabilitation of our patients.', src: '/assets/videos/WhatsApp Video 2026-02-23 at 5.20.48 PM.mp4' },
+        { id: 'v12', title: 'Surgical Excellence', desc: 'State-of-the-art operation theatre and clinical success.', src: '/assets/videos/WhatsApp Video 2026-02-23 at 5.20.48 PM (1).mp4' },
+        { id: 'v13', title: 'Patient Care Spotlight', desc: 'Our team providing compassionate and expert orthopaedic care.', src: '/assets/videos/WhatsApp Video 2026-02-23 at 5.21.55 PM.mp4' },
+    ];
+
+    // Promotional Posters (Instructions & Schemes)
+    const promotionalPosters = [
+        { id: 'p1', title: 'Ayushman Bharat PM-JAY', desc: 'Free treatment under government healthcare scheme', img: '/assets/fwdadvertismentposters/AYUSHMAN.png' },
+        { id: 'p2', title: 'Total Knee Replacement', desc: 'Regain mobility with advanced knee surgery', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.03.06.jpeg' },
+        { id: 'p3', title: 'Specialized Consultations', desc: 'Expert orthopaedic advice and treatment', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.03.06 (1).jpeg' },
+        { id: 'p4', title: 'Joint Replacement Care', desc: 'Comprehensive care for hip and knee joints', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.03.06 (2).jpeg' },
+        { id: 'p5', title: 'Advanced Spine Surgery', desc: 'Minimally invasive spinal procedures', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.05.jpeg' },
+        { id: 'p6', title: 'Safe Surgical Facility', desc: 'Highest safety standards in our modern OT', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.05 (1).jpeg' },
+        { id: 'p7', title: 'Patient Safety Protocols', desc: 'Committed to infection-free orthopaedic care', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.05 (2).jpeg' },
+        { id: 'p8', title: 'Modern Hospital Infrastructure', desc: 'State-of-the-art facility in Ambala', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.05 (3).jpeg' },
+        { id: 'p9', title: 'Health Awareness', desc: 'Community outreach for orthopaedic health', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.06 (1).jpeg' },
+        { id: 'p10', title: 'Emergency Care 24/7', desc: 'Round-the-clock orthopaedic trauma support', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.06 (2).jpeg' },
+        { id: 'p11', title: 'Clinical Expertise', desc: 'Leadership in advanced orthopaedic solutions', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.06 (6).jpeg' },
+        { id: 'p12', title: 'Joint Wellness Program', desc: 'Holistic approach to joint health and mobility', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.07 (4).jpeg' },
+        { id: 'p13', title: 'Specialist Outreach', desc: 'Dr. Mukesh Kumar - Dedicated Orthopaedic Surgeon', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.07 (7).jpeg' },
+        { id: 'p14', title: 'Contact Us', desc: 'Quality care just a phone call away', img: '/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.07 (8).jpeg' },
     ];
 
     // Main Template
@@ -107,8 +114,30 @@ export default function GalleryPage() {
                 </div>
             </section>
 
+            <!-- ===== HOSPITAL RECEPTION HIGHLIGHT ===== -->
+            <section class="section reception-feature-section">
+                <div class="container">
+                    <div class="section-header text-center" style="margin-bottom: 40px;">
+                        <span class="reception-badge">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                            Facility Highlight
+                        </span>
+                        <h2 style="color:#0D1B3E;">Our <span class="text-accent">Hospital Reception</span></h2>
+                        <p style="color:#526484;max-width:580px;margin:16px auto 0;line-height:1.7;font-size:1.05rem;">
+                            Step into a world of professional care. Our reception is designed to ensure a smooth and welcoming experience for every patient.
+                        </p>
+                    </div>
+                    
+                    <div class="reception-frame-wrapper">
+                        <div class="reception-img-inner">
+                            <img src="/assets/reception2.png" alt="Bhagat Hospital Reception" class="reception-main-img">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             <!-- ===== OPERATION THEATRE SECTION ===== -->
-            <section class="section ot-section">
+            <section class="section ot-section" style="background: white;">
                 <div class="container">
                     <div class="section-header text-center" style="margin-bottom: 50px;">
                         <span class="ot-section-badge">
@@ -164,10 +193,6 @@ export default function GalleryPage() {
                                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M2 12h20"/></svg>
                                         X-Ray
                                     </div>
-                                </div>
-                                <div class="xray-info">
-                                    <h4>${item.title}</h4>
-                                    <p>${item.desc}</p>
                                 </div>
                             </div>
                         `).join('')}
@@ -227,22 +252,49 @@ export default function GalleryPage() {
                         </p>
                     </div>
 
-                    <div class="achievement-gallery-grid">
-                        ${achievementImages.map(item => `
-                            <div class="achievement-gallery-card">
-                                <div class="achievement-gallery-img-wrap">
-                                    <img src="${item.img}" alt="${item.title}" loading="lazy">
-                                    <div class="achievement-gallery-ribbon">
-                                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
-                                        Award
-                                    </div>
-                                </div>
-                                <div class="achievement-gallery-info">
-                                    <h4>${item.title}</h4>
-                                    <p>${item.desc}</p>
+                    <!-- Featured Gold Medal Visual -->
+                    <div class="ach-highlight-container ach-highlight-container--centered" style="margin-bottom: 60px;">
+                        <div class="ach-medal-feature">
+                            <div class="ach-medal-glow"></div>
+                            <div class="ach-medal-frame">
+                                <img src="/assets/fwdachievements/gold medal.jpeg" alt="Gold Medal Award" class="ach-medal-img">
+                                <div class="ach-medal-overlay">
+                                    <div class="ach-medal-shine"></div>
                                 </div>
                             </div>
-                        `).join('')}
+                            <div class="ach-medal-caption">
+                                <i data-lucide="award" style="color:#F59E0B;"></i>
+                                <span>Official KOACON Gold Medal Ceremony</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ach-gallery-grid">
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG-20230927-WA0004.jpg" alt="National Recognition Award">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG-20231208-WA0016.jpg" alt="Excellence Certificate">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG-20231223-WA0080.jpg" alt="Medical Achievement Moment">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG20230927134114.jpg" alt="Conference Honour 2023">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG_20230808_190043.jpg" alt="Dr. Mukesh Kumar Award Ceremony">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/_U3A3287.JPG" alt="Gold Medal Certificate">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/image.png" alt="State Merit Recognition">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/image copy.png" alt="Clinical Excellence Award">
+                        </div>
+
                     </div>
                 </div>
             </section>
@@ -276,6 +328,35 @@ export default function GalleryPage() {
                 </div>
             </section>
 
+            <!-- ===== PROMOTIONS & OUTREACH ===== -->
+            <section class="section">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-badge section-badge--gold">Informational Awareness</span>
+                        <h2>Promotions & <span class="text-accent">Outreach</span></h2>
+                        <p>Latest health scheme information, treatment flyers, and patient instructional guides.</p>
+                    </div>
+
+                    <div class="promotions-grid-page">
+                        ${promotionalPosters.map(item => `
+                            <div class="promo-card-gallery">
+                                <div class="xray-img-wrap">
+                                    <img src="${item.img}" alt="${item.title}" loading="lazy">
+                                    <div class="promo-gallery-overlay">
+                                        <div class="promo-zoom-btn">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="promo-info-gallery">
+                                    <h4>${item.title}</h4>
+                                    <p>${item.desc}</p>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            </section>
         </div>
     `;
 }

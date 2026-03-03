@@ -6,21 +6,23 @@ export default function HomePage() {
             
             <div class="hero-dots"></div>
 
-            <div class="hero-right">
+            <div class="hero-left">
                 <div class="hero-visual-wrapper">
                     <div class="building-image-frame-full">
-                        <img src="/assets/HOSPITAL BUILDING.jpg" alt="Bhagat Orthopaedic Hospital">
+                        <img src="/assets/BUILDING.png" alt="Bhagat Orthopaedic Hospital">
                     </div>
                 </div>
             </div>
 
-            <div class="hero-left">
+            <div class="hero-right">
                 <div class="hero-text">
                     <span class="hero-badge-vibrant">
                          <i data-lucide="sparkles"></i>
                          Excellence in Orthopaedic Care
                     </span>
-                    <h1>Dr. Bhagat <br><span class="text-accent">Orthopaedic Hospital</span></h1>
+                    <div class="hero-title-img-wrap">
+                        <img src="/assets/home2.png" alt="Bhagat Orthopaedic Hospital" class="hero-title-img">
+                    </div>
                     <p class="hero-subtitle">Leading Orthopaedic Care in Ambala under the expert guidance of <strong><span style="white-space:nowrap">Dr. Mukesh Kumar</span></strong> - Gold Medalist &amp; Joint Replacement Specialist</p>
                     
                     <div class="hero-stats-premium">
@@ -137,7 +139,7 @@ export default function HomePage() {
                         <div class="why-photo-wrap">
                             <div class="why-photo-ring"></div>
                             <div class="why-photo-frame">
-                                <img src="/assets/doctor2.png" alt="Dr. Mukesh Kumar">
+                                <img src="/assets/doctor2.jpg" alt="Dr. Mukesh Kumar">
                             </div>
                             <!-- Floating gold medal badge -->
                             <div class="why-float-badge why-float-badge--gold">
@@ -207,6 +209,98 @@ export default function HomePage() {
             </div>
         </section>
 
+        <!-- Patient Outreach & Special Schemes -->
+        <section class="outreach-section section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge section-badge--gold">Institutional Schemes</span>
+                    <h2>Patient Outreach & <br><span class="text-accent">Special Schemes</span></h2>
+                    <p>Committed to making quality orthopaedic care accessible through government collaborations and community awareness.</p>
+                </div>
+
+                <div class="outreach-marquee-wrap">
+                    <div class="outreach-track" id="outreach-track">
+                        <!-- Ayushman Bharat Highlight -->
+                        <div class="outreach-item outreach-item--highlight">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/AYUSHMAN.png" alt="Ayushman Bharat - Free Treatment Under PM-JAY">
+                                <div class="outreach-overlay">
+                                    <div class="outreach-badge">Govt. Scheme</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Other Posters -->
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.03.06.jpeg" alt="Knee Replacement Information">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.03.06 (1).jpeg" alt="Orthopaedic Consultation">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.03.06 (2).jpeg" alt="Joint Care Flyer">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.05.jpeg" alt="Advanced Spine Care">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.05 (1).jpeg" alt="Surgical Excellence">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.05 (2).jpeg" alt="Patient Care Poster">
+                            </div>
+                        </div>
+                         <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.05 (3).jpeg" alt="Modern Medical Facility">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.06 (1).jpeg" alt="Orthopaedic Awareness">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.06 (2).jpeg" alt="Hospital Services">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.06 (6).jpeg" alt="Medical Expertise Flyer">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.07 (4).jpeg" alt="Patient Health Poster">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.07 (7).jpeg" alt="Treatment Awareness">
+                            </div>
+                        </div>
+                        <div class="outreach-item">
+                            <div class="xray-img-wrap">
+                                <img src="/assets/fwdadvertismentposters/WhatsApp Image 2024-01-04 at 20.07.07 (8).jpeg" alt="Dr. Mukesh Kumar Clinic flyer">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- CTA Section -->
         <section class="cta-section">
             <div class="cta-orb cta-orb-1"></div>
@@ -247,7 +341,7 @@ export default function HomePage() {
                             </div>
                             <div class="emergency-text">
                                 <span>Emergency Contact</span>
-                                <strong>+91-8891687297</strong>
+                                <strong>7494914293, 0171-2987297</strong>
                             </div>
                         </div>
                     </div>

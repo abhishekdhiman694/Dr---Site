@@ -33,7 +33,7 @@ export default function ContactPage() {
                                     </div>
                                     <div class="info-card-body">
                                         <h3>Phone Numbers</h3>
-                                        <p>Main Line: <strong>+91-8891687297</strong></p>
+                                        <p>Main Line: <strong>7494914293, 0171-2987297</strong></p>
                                         <p class="emergency-tag">Available 24/7 for Emergencies</p>
                                     </div>
                                 </div>
@@ -44,8 +44,8 @@ export default function ContactPage() {
                                     </div>
                                     <div class="info-card-body">
                                         <h3>Email Support</h3>
-                                        <p>General: <a href="mailto:mukeshmedico@gmail.com">mukeshmedico@gmail.com</a></p>
-                                        <p>Appointments: appointments@bhagathospital.com</p>
+                                        <p>General: <a href="mailto:contactusboh@gmail.com">contactusboh@gmail.com</a></p>
+                                        <p>Appointments: contactusboh@gmail.com</p>
                                     </div>
                                 </div>
 
@@ -88,21 +88,27 @@ export default function ContactPage() {
                                     </div>
                                 </div>
 
-                                <form id="appointment-form" class="premium-form">
+                                <form id="appointment-form" action="https://api.web3forms.com/submit" method="POST" class="premium-form">
+                                    <!-- Web3Forms Config -->
+                                    <input type="hidden" name="access_key" value="7170d5af-9804-4244-8711-e34e1af4e37f">
+                                    <input type="hidden" name="subject" value="New Appointment Request - Bhagat Hospital">
+                                    <input type="hidden" name="from_name" value="Hospital Website">
+                                    <input type="checkbox" name="botcheck" id="" style="display: none;">
+
                                     <div class="form-group-wrap">
                                         <div class="form-group">
                                             <label>Your Full Name *</label>
-                                            <input type="text" placeholder="e.g. Rahul Sharma" required>
+                                            <input type="text" name="name" placeholder="e.g. Rahul Sharma" required>
                                         </div>
                                         <div class="form-group">
                                             <label>Mobile Number *</label>
-                                            <input type="tel" placeholder="+91-0000000000" required>
+                                            <input type="tel" name="phone" placeholder="+91-0000000000" required>
                                         </div>
                                     </div>
 
                                     <div class="form-group">
                                         <label>Specialty Required *</label>
-                                        <select required>
+                                        <select name="specialty" required>
                                             <option value="">Select Specialty</option>
                                             <option value="joint">Joint Replacement</option>
                                             <option value="spine">Spine Surgery</option>
@@ -116,11 +122,11 @@ export default function ContactPage() {
                                     <div class="form-group-wrap">
                                         <div class="form-group">
                                             <label>Preferred Date</label>
-                                            <input type="date">
+                                            <input type="date" name="date">
                                         </div>
                                         <div class="form-group">
                                             <label>Preferred Shift</label>
-                                            <select>
+                                            <select name="shift">
                                                 <option value="morning">Morning (10 AM - 01 PM)</option>
                                                 <option value="evening">Evening (05 PM - 07 PM)</option>
                                             </select>
@@ -129,14 +135,30 @@ export default function ContactPage() {
 
                                     <div class="form-group">
                                         <label>Briefly describe your symptoms</label>
-                                        <textarea rows="4" placeholder="How can we help you?"></textarea>
+                                        <textarea name="message" rows="4" placeholder="How can we help you?"></textarea>
                                     </div>
+
+                                    <!-- Redirect on Success -->
+                                    <input type="hidden" name="redirect" value="https://web3forms.com/success">
 
                                     <button type="submit" class="form-submit-btn">
                                         <span>Confirm Appointment Request</span>
                                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
                                     </button>
                                 </form>
+
+                                <!-- Success Animation Container -->
+                                <div id="form-success-state" class="form-success-state" style="display: none;">
+                                    <div class="success-icon-wrap">
+                                        <div class="success-circle"></div>
+                                        <svg class="success-checkmark" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                    </div>
+                                    <h2>Request Submitted!</h2>
+                                    <p>Thank you for choosing Bhagat Hospital. Our team will contact you shortly to confirm your slot.</p>
+                                    <button class="btn-secondary" onclick="window.location.reload()">Send Another Request</button>
+                                </div>
                             </div>
                         </div>
 

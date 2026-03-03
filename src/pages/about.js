@@ -21,7 +21,7 @@ export default function AboutPage() {
                     <div class="about-hero-flex">
                         <div class="about-hero-content">
                             <span class="section-badge" style="background:rgba(245,158,11,0.15);color:#F59E0B;border:1px solid rgba(245,158,11,0.3);">Est. 2016 · Ambala City</span>
-                            <h1>About <span class="about-hero-highlight">Dr. Bhagat</span><br>Orthopaedic Hospital</h1>
+                            <h1>About <span class="about-hero-highlight">Bhagat</span><br>Orthopaedic Hospital</h1>
                             <p>A centre of excellence in orthopaedic care, built on trust, precision, and compassion — serving the people of Ambala and beyond.</p>
                         </div>
                         
@@ -123,7 +123,7 @@ export default function AboutPage() {
                         <!-- Image Side -->
                         <div class="about-image-side">
                             <div class="about-img-wrapper">
-                                <img src="/assets/HOSPITAL BUILDING.jpg" alt="Bhagat Orthopaedic Hospital Building">
+                                <img src="/assets/BUILDING.png" alt="Bhagat Orthopaedic Hospital Building">
                                 <div class="about-img-badge">
                                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
                                     <div>

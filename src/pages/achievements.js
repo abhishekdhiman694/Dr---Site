@@ -80,30 +80,32 @@ export default function AchievementsPage() {
                         <h2>Major Awards</h2>
                         <p>Nationally recognised for excellence in orthopaedic research and medical service</p>
                     </div>
-                    <div class="ach-awards-grid">
-
-                        <!-- Gold Medal -->
-                        <div class="ach-award-card ach-award-card--gold">
-                            <div class="ach-award-glow"></div>
-                            <div class="ach-award-top">
-                                <div class="ach-award-icon ach-award-icon--gold">
-                                    <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                                        <circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
-                                    </svg>
+                    
+                    <div class="ach-highlight-container ach-highlight-container--centered">
+                        <!-- Featured Gold Medal Visual -->
+                        <div class="ach-medal-feature">
+                            <div class="ach-medal-glow"></div>
+                            <div class="ach-medal-frame">
+                                <img src="/assets/fwdachievements/gold medal.jpeg" alt="Gold Medal Award" class="ach-medal-img">
+                                <div class="ach-medal-overlay">
+                                    <div class="ach-medal-shine"></div>
                                 </div>
-                                <span class="ach-award-year">2014</span>
                             </div>
-                            <div class="ach-award-label">🥇 Gold Medal Award</div>
-                            <h3>Articular Aspergillosis of Hip and Knee Joint — A Case Series</h3>
-                            <p>KOACON 2014 · 33rd Annual Conference, Kerala Orthopaedics Association</p>
-                            <div class="ach-award-footer">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                                Kerala Orthopaedics Association
+                            <div class="ach-medal-caption">
+                                <i data-lucide="award" style="color:#F59E0B;"></i>
+                                <span>Official KOACON Gold Medal Ceremony</span>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </section>
 
+            <!-- Major Award Cards -->
+            <section class="section" style="background: white; padding-top: 0;">
+                <div class="container">
+                    <div class="ach-awards-grid" style="display: flex; justify-content: center;">
                         <!-- Haryana Chikitsak Award -->
-                        <div class="ach-award-card ach-award-card--navy">
+                        <div class="ach-award-card ach-award-card--navy" style="max-width: 600px; width: 100%;">
                             <div class="ach-award-glow ach-award-glow--navy"></div>
                             <div class="ach-award-top">
                                 <div class="ach-award-icon ach-award-icon--navy">
@@ -120,6 +122,44 @@ export default function AchievementsPage() {
                                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                                 Government of Haryana
                             </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Achievements Gallery Section -->
+            <section class="section" style="background: white; border-top: 1px solid #eee;">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="section-badge" style="background:rgba(30,58,138,0.08);color:#1E3A8A;border:1px solid rgba(30,58,138,0.15);">Gallery of Honour</span>
+                        <h2>Visual Milestones</h2>
+                        <p>A collection of certificates, moments, and recognition from prestigious medical platforms.</p>
+                    </div>
+
+                    <div class="ach-gallery-grid">
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG-20230927-WA0004.jpg" alt="National Recognition Award">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG-20231208-WA0016.jpg" alt="Excellence Certificate">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG-20231223-WA0080.jpg" alt="Medical Achievement Moment">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG20230927134114.jpg" alt="Conference Honour 2023">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/IMG_20230808_190043.jpg" alt="Dr. Mukesh Kumar Award Ceremony">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/_U3A3287.JPG" alt="KOACON Gold Medal Certificate">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/image.png" alt="Recent Achievement Update">
+                        </div>
+                        <div class="ach-gallery-item">
+                            <img src="/assets/fwdachievements/image copy.png" alt="Clinical Excellence Award">
                         </div>
 
                     </div>

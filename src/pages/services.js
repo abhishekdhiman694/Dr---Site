@@ -75,7 +75,10 @@ export default function ServicesPage() {
                                 <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Computer-Assisted Navigation Surgery</li>
                                 <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Minimally Invasive Techniques</li>
                             </ul>
-                            <a href="/contact" data-link class="svc-cta">Book Consultation <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+                            <div style="display:flex; flex-direction:column; gap:10px;">
+                                <a href="/contact" data-link class="svc-cta">Book Consultation <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+                                <a href="#revision-arthroplasty" class="svc-cta" style="color: #2563EB; font-weight: 500;">Learn About Revisions <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+                            </div>
                         </div>
 
                         <!-- Spine Surgery -->
@@ -142,7 +145,7 @@ export default function ServicesPage() {
                                 <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Growth Plate Injuries</li>
                                 <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Developmental Hip Dysplasia</li>
                             </ul>
-                            <a href="/contact" data-link class="svc-cta">Book Consultation <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
+                            <a href="#growth-modulation" class="svc-cta">Learn About Growth Modulation <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></a>
                         </div>
 
                         <!-- Sports Medicine -->
@@ -361,7 +364,7 @@ export default function ServicesPage() {
                         </div>
 
                         <!-- Growth Modulation -->
-                        <div class="knowledge-item">
+                        <div id="growth-modulation" class="knowledge-item">
                             <div class="knowledge-visual">
                                 <div class="knowledge-type-badge">Pediatric Innovation</div>
                                 <div class="knowledge-icon-large">
@@ -369,32 +372,211 @@ export default function ServicesPage() {
                                         <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline>
                                     </svg>
                                 </div>
-                                <h3>Growth Modulation</h3>
+                                <h3>Growth Modulation in Deformity Correction</h3>
                             </div>
                             <div class="knowledge-info">
                                 <div class="knowledge-summary">
-                                    A minimally invasive technique used to correct child limb deformities by harnessing the body's natural growth plates — like staking a leaning tree.
+                                    In pediatric orthopedics, growth modulation is a clever, "work smarter, not harder" approach to correcting limb deformities by taking advantage of the child's natural growth.
                                 </div>
+                                
+                                <div class="knowledge-medical-text">
+                                    <h4>How It Works: The "Hinged" Principle</h4>
+                                    <p>Most long bones (like the femur or tibia) grow from specialized areas near the ends called <strong>epiphyseal plates (growth plates)</strong>. By temporarily slowing down growth on one side of a bone, we allow the other side to "catch up," naturally straightening the limb over time.</p>
+                                    <p><strong>Tension Band Plating:</strong> This is the most common method. A small "eight-plate" acts like a hinge. The side with the plate stops lengthening, while the unimpeded side continues to grow, much like steering a car by braking one set of wheels.</p>
+                                </div>
+
+                                <div class="comparison-table-wrapper">
+                                    <table class="medical-comparison-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Feature</th>
+                                                <th>Growth Modulation</th>
+                                                <th>Traditional Osteotomy</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong>Invasiveness</strong></td>
+                                                <td>Minimally invasive (tiny incisions)</td>
+                                                <td>Major surgery (cutting the bone)</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Recovery</strong></td>
+                                                <td>Rapid; usually walking same day</td>
+                                                <td>Weeks/months; often requires casts</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Hardware</strong></td>
+                                                <td>Small plates/screws</td>
+                                                <td>Large plates, rods, or frames</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Timing</strong></td>
+                                                <td>Must be done before plates close</td>
+                                                <td>Can be done at any age</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
                                 <div class="knowledge-details-grid">
                                     <div class="details-group">
-                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg> Key Benefits</h4>
+                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> When is it used?</h4>
                                         <ul class="details-list">
-                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Minimally Invasive:</strong> Small incisions, often outpatient.</span></li>
-                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Fast Recovery:</strong> Children are usually walking within 2-3 days.</span></li>
-                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>No Casts Needed:</strong> Unlike traditional bone-cutting surgery.</span></li>
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Angular Deformities:</strong> "Knock-knees", "bow-legs", or ankle tilts.</span></li>
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Length Discrepancy:</strong> Tethering the longer leg to let the shorter catch up.</span></li>
                                         </ul>
                                     </div>
                                     <div class="details-group">
-                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg> Deformities Treated</h4>
-                                        <ul class="details-list">
-                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Genu Valgum:</strong> Commonly known as "Knock-knees".</span></li>
-                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Genu Varum:</strong> Commonly known as "Bowed legs".</span></li>
-                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Limb Lengths:</strong> Correcting legs of different lengths.</span></li>
-                                        </ul>
+                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> The "Goldilocks" Timing</h4>
+                                        <p class="text-sm">Timing is everything. Regular X-rays help us monitor progress and pull the "brakes" at exactly the right moment to avoid under or over-correction.</p>
                                     </div>
                                 </div>
+
                                 <div class="knowledge-footer">
-                                    <span class="knowledge-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Timing is everything — must be done during the growth phase.</span>
+                                    <span class="knowledge-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg> This technique is dependent on the growth plates being open (before skeletal maturity).</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Revision Arthroplasty -->
+                        <div id="revision-arthroplasty" class="knowledge-item">
+                            <div class="knowledge-visual">
+                                <div class="knowledge-type-badge">Complex Redo Surgery</div>
+                                <div class="knowledge-icon-large">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 2v6h-6"></path><path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path><path d="M3 22v-6h6"></path><path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path>
+                                    </svg>
+                                </div>
+                                <h3>Revision Arthroplasty</h3>
+                            </div>
+                            <div class="knowledge-info">
+                                <div class="knowledge-summary">
+                                    Revision arthroplasty is essentially a "redo" of a previous joint replacement. It is a surgery where a surgeon removes a failing artificial joint (prosthesis) and replaces it with a new one.
+                                </div>
+                                
+                                <div class="knowledge-medical-text">
+                                    <h4>Why is it needed?</h4>
+                                    <p>While primary joint replacements are highly successful, they can eventually wear out, loosen, or become infected. A revision is usually triggered by a specific failure of the previous implant:</p>
+                                </div>
+
+                                <div class="knowledge-details-grid" style="margin-bottom: 30px;">
+                                    <div class="details-group">
+                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Failure Triggers</h4>
+                                        <ul class="details-list">
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Aseptic Loosening:</strong> Most common reason; weakening bond between implant and bone.</span></li>
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Infection:</strong> Bacteria settling on metal/plastic surfaces requiring removal rituals.</span></li>
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Instability:</strong> Weakened ligaments or misalignment causing dislocations.</span></li>
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Periprosthetic Fracture:</strong> Bone break around the existing implant, often from falls.</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="details-group">
+                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg> The Procedure</h4>
+                                        <p class="text-sm">Surgeons use <strong>Specialized Implants</strong> with longer stems for better stability in thinner or damaged bone. They may also use <strong>Bone Grafts</strong> or <strong>Augments</strong> (metal wedges) to fill gaps where bone loss has occurred.</p>
+                                    </div>
+                                </div>
+
+                                <div class="knowledge-medical-text">
+                                    <h4>How it differs from Primary Surgery</h4>
+                                </div>
+
+                                <div class="comparison-table-wrapper">
+                                    <table class="medical-comparison-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Feature</th>
+                                                <th>Primary Arthroplasty</th>
+                                                <th>Revision Arthroplasty</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong>Surgical Goal</strong></td>
+                                                <td>Replace worn-out cartilage.</td>
+                                                <td>Remove old metal, fix bone loss, and install new parts.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Bone Quality</strong></td>
+                                                <td>Generally strong and intact.</td>
+                                                <td>Often weakened, scarred, or missing (requires grafts).</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Hardware</strong></td>
+                                                <td>Standard, "off-the-shelf" parts.</td>
+                                                <td>Specialized, longer stems or custom 3D-printed parts.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Complexity</strong></td>
+                                                <td>1–2 hours; predictable.</td>
+                                                <td>3–5+ hours; technically demanding.</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="knowledge-details-grid">
+                                    <div class="details-group">
+                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg> Recovery: "A Marathon"</h4>
+                                        <ul class="details-list">
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Initial Phase:</strong> More weight-bearing restrictions while grafts heal.</span></li>
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Long-term:</strong> 12–24 months to reach maximum improvement in strength.</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="details-group">
+                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg> Reality Check</h4>
+                                        <p class="text-sm">While excellent for restoring mobility, a "new" revision joint rarely feels exactly as "perfect" as a successful primary joint did in its prime.</p>
+                                    </div>
+                                </div>
+
+                                <div class="knowledge-footer">
+                                    <span class="knowledge-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg> Specialized implants and techniques are required for these complex redo procedures.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Advanced Pain Management -->
+                        <div id="advanced-pain-management" class="knowledge-item">
+                            <div class="knowledge-visual">
+                                <div class="knowledge-type-badge">Interventional Care</div>
+                                <div class="knowledge-icon-large">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                                    </svg>
+                                </div>
+                                <h3>Advanced Pain Management</h3>
+                            </div>
+                            <div class="knowledge-info">
+                                <div class="knowledge-summary">
+                                    Advanced Pain Management (Interventional Pain Management) is a specialized branch of medicine that moves beyond simple "pills and rest." It focuses on identifying the exact biological source of pain and using minimally invasive procedures to "shut it off" at the source.
+                                </div>
+                                
+                                <div class="knowledge-medical-text">
+                                    <h4>The Core Philosophy: "Targeting the Generator"</h4>
+                                    <p>We don't just treat the feeling; we look for the <strong>pain generator</strong>—the specific nerve, joint, or disc causing the trouble.</p>
+                                    <ul class="details-list" style="margin-top: 15px;">
+                                        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Precision:</strong> Real-time imaging (X-ray/Ultrasound) to guide interventions.</span></li>
+                                        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Non-Opioid Focused:</strong> Reducing or eliminating the need for addictive painkillers.</span></li>
+                                    </ul>
+                                </div>
+
+                                <div class="knowledge-details-grid" style="margin-top: 30px;">
+                                    <div class="details-group">
+                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg> High-Tech Interventions</h4>
+                                        <ul class="details-list">
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Neuromodulation:</strong> Spinal Cord Stimulation (SCS) — a "pacemaker" for pain.</span></li>
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Radiofrequency Ablation:</strong> Using heat to disable pain-signaling nerves.</span></li>
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Regenerative Medicine:</strong> PRP and Stem Cell therapy to trigger natural healing.</span></li>
+                                            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Targeted Injections:</strong> Guided Epidurals and Facet Joint injections.</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="details-group">
+                                        <h4><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg> Who is it for?</h4>
+                                        <p class="text-sm">Ideal for patients with chronic back/neck pain (especially post-surgery), neuropathy, CRPS, or severe arthritis where standard treatments have failed.</p>
+                                    </div>
+                                </div>
+
+                                <div class="knowledge-footer">
+                                    <span class="knowledge-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg> Advanced pain management is multimodal, combining procedures with specialized rehab.</span>
                                 </div>
                             </div>
                         </div>
@@ -562,7 +744,7 @@ export default function ServicesPage() {
                                 </div>
                                 <div class="emergency-text">
                                     <span>Emergency Contact</span>
-                                    <strong>+91-8891687297</strong>
+                                    <strong>7494914293, 0171-2987297</strong>
                                 </div>
                             </div>
                         </div>

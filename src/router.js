@@ -1,3 +1,30 @@
+// // Simple client-side router
+// class Router {
+//     constructor() {
+//         this.routes = {};
+//         this.currentPage = null;
+
+//         window.addEventListener('popstate', () => {
+//             this.loadRoute(window.location.pathname);
+//         });
+
+//         document.addEventListener('click', (e) => {
+//             if (e.target.matches('[data-link]')) {
+//                 e.preventDefault();
+//                 this.navigateTo(e.target.getAttribute('href'));
+//             }
+//         });
+//     }
+
+//     register(path, handler) {
+//         this.routes[path] = handler;
+//     }
+
+//     navigateTo(path) {
+//         history.pushState(null, null, path);
+//         this.loadRoute(path);
+//     }
+
 // Simple client-side router
 class Router {
     constructor() {
@@ -9,9 +36,10 @@ class Router {
         });
 
         document.addEventListener('click', (e) => {
-            if (e.target.matches('[data-link]')) {
+            const link = e.target.closest('[data-link]');
+            if (link) {
                 e.preventDefault();
-                this.navigateTo(e.target.getAttribute('href'));
+                this.navigateTo(link.getAttribute('href'));
             }
         });
     }
@@ -35,14 +63,40 @@ class Router {
             document.getElementById('page-content').innerHTML = content;
             this.currentPage = path;
 
+            // Scroll again after content is injected to ensure it sticks
+            window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+
+            // Show announcement banner only on home page
+            const banner = document.getElementById('announcement-banner');
+            if (banner) {
+                if (path === '/' || path === '') {
+                    banner.classList.remove('hidden');
+                    banner.style.display = '';
+                } else {
+                    banner.style.display = 'none';
+                }
+            }
+
             // Reinitialize icons after page load
             if (window.lucide) {
-                window.lucide.createIcons();
+                window.lucide.createIcons({ icons: window.lucide.icons });
             }
 
             // Trigger animations
             if (window.initPageAnimations) {
                 window.initPageAnimations();
+            }
+
+            // ✅ Re-initialize announcement banner on every home page load
+            if (path === '/' || path === '') {
+                if (window.initAnnouncementBanner) {
+                    window.initAnnouncementBanner();
+                }
+            }
+
+            // ✅ Re-initialize lightbox on every page load
+            if (window.initLightbox) {
+                window.initLightbox();
             }
         }
     }
